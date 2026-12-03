@@ -1,162 +1,358 @@
 # DefenceDoc AI
+
 ### An Offline Small Language Model Assistant for Indian Defence Procurement and Policy Documents
 
-**Repository:** [github.com/shubhamsrivastava08/DefenceDoc-AI](https://github.com/shubhamsrivastava08/DefenceDoc-AI)  
-**Target Hardware:** Offline ≤ 8 GB GPU VRAM or CPU-only (zero external API calls at runtime)  
-**Project Status:** Complete academic research prototype with measured Kaggle GPU/CPU benchmarks, QLoRA fine-tuning logs, 3 mandatory baselines, and honest failure-mode reporting.
+**Repository:** [DefenceDoc-AI-SLM](https://github.com/shubhamsrivastava08/DefenceDoc-AI-SLM)
+
+**Project:** Promact Infotech SLM Assignment – Defence Domain
+
+**Core Model:** Qwen2.5-1.5B-Instruct
+
+**Execution:** Local Ollama / Hugging Face Transformers
+
+**Experimentation:** Kaggle Tesla T4 GPU and CPU
+
+---
 
 ## 1. Project Overview
 
-DefenceDoc AI is an offline assistant for openly published, unclassified Indian defence procurement and policy manuals—specifically the **Defence Acquisition Procedure (DAP) 2020** and **Defence Procurement Manual (DPM) 2025**.
+DefenceDoc AI is an academic research prototype designed to assist with understanding openly published, unclassified Indian defence procurement and policy documents.
 
-It addresses two core tasks:
-1. **Task 1 — Context-Aware Acronym Expansion:** Expands domain-specific procurement acronyms (e.g., `AoN`, `GSQR`, `ToT`, `CFA`, `IDDM`, `DAP`) where civilian meanings are incorrect.
-2. **Task 2 — Source-Grounded Summarisation (≤ 120 words):** Summarises 500–1,500 word policy passages without adding unsupported facts.
+The project focuses on two major documents:
 
-The system pairs a deterministic, source-verified glossary resolver (`src/task1/acronym_expander.py`) with quantized `Qwen/Qwen2.5-1.5B-Instruct` (runnable offline via local Ollama or 4-bit Hugging Face Transformers) and a pre-generation scope-safety gate (`demo.py`).
+- Defence Acquisition Procedure (DAP) 2020
+- Defence Procurement Manual (DPM) 2025
 
-## 2. Verified Glossary (Task 1)
+It addresses two core problems:
 
-| Acronym | Official Expansion | Source Grounding |
-| :--- | :--- | :--- |
-| RFI | Request for Information | DAP 2020 (p. 33) |
-| RFP | Request for Proposal | DPM 2025 (p. 24) |
-| DAP | Defence Acquisition Procedure *(or Delivery at Point in logistics context)* | DAP 2020 (p. 12) / DPM 2025 |
-| DPP | Defence Procurement Procedure | DAP 2020 (p. 12) |
-| ToT | Transfer of Technology | DAP 2020 (p. 111) |
-| CFA | Competent Financial Authority | DAP 2020 (p. 33) |
-| TEC | Technical Evaluation Committee | DPM 2025 (p. 248) |
-| IDDM | Indigenously Designed, Developed and Manufactured | DAP 2020 (p. 13) |
-| AoN | Acceptance of Necessity | DAP 2020 (p. 334) |
-| GSQR | General Staff Qualitative Requirement | DPM 2025 (p. 10) |
+1. **Context-Aware Acronym Expansion:** Identifying and expanding defence procurement terminology using a source-verified glossary.
+2. **Source-Grounded Summarisation:** Producing concise summaries of policy passages while keeping the output grounded in the original source.
 
-## 3. Repository Structure
+The system combines deterministic glossary resolution, Small Language Model inference, document processing, and a scope-safety mechanism.
+
+## 2. Project Objectives
+
+- Build an offline-capable AI assistant for defence policy documents.
+- Handle domain-specific acronyms accurately.
+- Generate summaries within a 120-word limit.
+- Explore Small Language Models on resource-constrained hardware.
+- Experiment with quantization and QLoRA fine-tuning.
+- Compare model-based approaches with deterministic and extractive baselines.
+- Evaluate performance, efficiency, and safety limitations.
+
+## 3. Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Programming | Python |
+| Language Models | Qwen2.5-1.5B-Instruct, Qwen2.5-7B-Instruct |
+| Model Framework | Hugging Face Transformers |
+| Fine-tuning | PEFT, QLoRA |
+| Quantization | BitsAndBytes, 4-bit NF4 |
+| Local Inference | Ollama |
+| Experimentation | Kaggle Notebooks |
+| GPU | NVIDIA Tesla T4 |
+| Data Processing | Pandas, PyMuPDF, PyPDF |
+| Evaluation | ROUGE, Exact Match |
+| Data Storage | CSV, JSON, TXT, PDF, XLSX |
+| Development | VS Code, Windows, Python virtual environment |
+
+## 4. AI Tools and Development Assistance
+
+The project involved several AI tools and platforms, each serving a different purpose.
+
+### 4.1 ChatGPT
+
+ChatGPT was used as a development assistant for:
+
+- Structuring and scaffolding the Hugging Face Kaggle notebook.
+- Supporting the implementation of the unified offline CLI.
+- Debugging QLoRA assistant-only label masking using `-100`.
+- Improving project documentation and technical explanations.
+- Assisting with code organization and troubleshooting.
+
+### 4.2 Google Gemini
+
+Gemini was also used as an AI development assistant during the project.
+
+Its use should be understood as development support, not as a runtime dependency of the final application.
+
+### 4.3 Kaggle
+
+Kaggle provided the cloud experimentation environment.
+
+It was used for:
+
+- Running Hugging Face model experiments.
+- Accessing NVIDIA Tesla T4 GPU resources.
+- Testing 4-bit and 8-bit quantization.
+- Experimenting with QLoRA fine-tuning.
+- Measuring GPU memory usage and inference speed.
+- Running CPU-only benchmarks.
+- Comparing model performance against baseline approaches.
+
+The project includes reproducible notebooks:
+
+- `DefenceDoc_AI_Kaggle_Workbook.ipynb`
+- `DefenceDoc_AI_Kaggle_Workbook_v2.ipynb`
+
+### 4.4 Ollama
+
+Ollama was used to execute the Qwen2.5-1.5B model locally.
+
+It supports:
+
+- Local model management.
+- Offline text generation after model download.
+- Local summarisation.
+- Testing without external inference APIs.
+
+The application can use a locally installed Ollama model. An extractive summarisation fallback is also available when Ollama is unavailable.
+
+**Important:** ChatGPT and Gemini were used during development. They are not required to run the final application.
+
+## 5. System Architecture
+
+The application contains two primary processing tasks.
+
+### Task 1: Context-Aware Acronym Expansion
+
+The system identifies domain-specific acronyms and resolves their meanings using a verified glossary and surrounding context.
+
+Examples:
+
+| Acronym | Expansion |
+|---|---|
+| AoN | Acceptance of Necessity |
+| GSQR | General Staff Qualitative Requirement |
+| ToT | Transfer of Technology |
+| CFA | Competent Financial Authority |
+| IDDM | Indigenously Designed, Developed and Manufactured |
+| RFI | Request for Information |
+| RFP | Request for Proposal |
+| TEC | Technical Evaluation Committee |
+
+The deterministic glossary resolver is implemented in:
+
+`src/task1/acronym_expander.py`
+
+### Task 2: Source-Grounded Summarisation
+
+The summarisation system processes policy passages and generates summaries of no more than 120 words.
+
+The implementation supports:
+
+- Local Ollama inference.
+- Hugging Face model experimentation.
+- Extractive summarisation baseline.
+- ROUGE-based evaluation.
+
+## 6. Model Development and Experimentation
+
+The project explored Qwen2.5 models in different configurations.
+
+| Model | Experiment |
+|---|---|
+| Qwen2.5-1.5B-Instruct | Zero-shot baseline |
+| Qwen2.5-7B-Instruct | Larger-model baseline |
+| Qwen2.5-1.5B-Instruct | QLoRA fine-tuning |
+| Qwen2.5-1.5B via Ollama | Local inference |
+
+### QLoRA Experiment
+
+The QLoRA v2 experiment used:
+
+- 4-bit NF4 quantization.
+- Rank: 16.
+- Alpha: 32.
+- Training epochs: 6.
+- Training steps: 120.
+- Trainable parameters: approximately 4.36 million.
+- Trainable parameter percentage: 0.2815%.
+
+The experiment was executed on Kaggle Tesla T4 hardware.
+
+The training loss decreased from 0.999 to 0.005, but Task 1 test accuracy remained 42%.
+
+The trained adapter checkpoint was not exported before the Kaggle session ended. The training notebook and experiment configuration are retained for reproducibility.
+
+## 7. Evaluation and Results
+
+The project includes three mandatory baselines and QLoRA evaluation.
+
+### Task 1 Results
+
+| System | Exact Match |
+|---|---:|
+| Rule-Based Glossary | 98.0% |
+| Qwen2.5-7B Zero-Shot | 56.0% |
+| Qwen2.5-1.5B Zero-Shot | 42.0% |
+| Qwen2.5-1.5B QLoRA v2 | 42.0% |
+
+The deterministic glossary outperformed standalone SLM generation for the evaluated closed-vocabulary acronym task.
+
+### Task 2 Results
+
+On the evaluated held-out passages, the Kaggle 4-bit model achieved 5/5 compliance with the 120-word limit.
+
+| Summariser | ROUGE-1 F1 | ROUGE-2 F1 | ROUGE-L F1 |
+|---|---:|---:|---:|
+| Extractive Baseline | 0.2845 | 0.0522 | 0.1810 |
+| Local Ollama | 0.4834 | 0.2392 | 0.3507 |
+| Kaggle 4-bit Qwen2.5-1.5B | 0.5029 | 0.2081 | 0.3886 |
+
+ROUGE scores measure textual overlap and do not independently establish factual faithfulness.
+
+### Hardware Efficiency
+
+| Environment | Configuration | VRAM | Speed |
+|---|---|---:|---:|
+| Kaggle Tesla T4 | 4-bit NF4 | 1.007 GiB | 9.21 tok/sec |
+| Kaggle Tesla T4 | 8-bit | 1.202 GiB | 5.65 tok/sec |
+| Kaggle CPU | FP32 | 0 GiB | 2.92 tok/sec |
+
+These are measured experimental results, not universal performance guarantees.
+
+## 8. Repository Structure
 
 ```text
-DefenceDoc_AI/
+DefenceDoc-AI-SLM/
+│
 ├── README.md
-├── requirements.txt
 ├── .gitignore
-├── demo.py                                    # Unified offline CLI demo (Task 1, Task 2, safety gate)
-├── notebooks/
-│   ├── DefenceDoc_AI_Kaggle_Workbook_v2.ipynb # Reproducible Hugging Face GPU notebook (QLoRA, 7B, quant, safety)
-│   └── DefenceDoc_AI_Kaggle_Workbook.ipynb    # Initial Ollama-based Kaggle workbook
-├── data/
-│   ├── README.md                              # Public MoD source provenance
-│   ├── raw/                                   # DAP_2020.pdf, DPM_2025.pdf
-│   ├── processed/                             # Cleaned texts, verified_glossary.csv, 5 Task 2 test passages
-│   └── test/                                  # 100-item Task 1 evaluation set (CSV & XLSX)
-├── evaluation/
-│   ├── refusal_test_prompts.csv               # 25 scope-limit & benign safety prompts
-│   ├── task2_hallucination_audit_template.csv # Claim-level factuality audit sheet for 5 passages
-│   └── results/                               # Baselines table, contamination check, QLoRA loss, efficiency CSV
-├── src/
-│   ├── task1/                                 # Acronym expansion & review-set scripts
-│   ├── task2/                                 # Extractive baseline & Ollama summarisation scripts
-│   └── data_prep/                             # Text cleaning, AoN repair, deduplication scripts
-├── docs/
-│   ├── model_card.md
-│   └── DefenceDoc_AI_Model_Card.pdf           # 1-page Model Card
-└── reports/
-    ├── technical_report.md
-    └── DefenceDoc_AI_Technical_Report.pdf     # 4-page Technical Report with charts & baselines
+│
+└── DefenceDoc_AI/
+    ├── chat.py
+    ├── demo.py
+    ├── readme.md
+    ├── requirements.txt
+    │
+    ├── data/
+    │   ├── raw/
+    │   ├── processed/
+    │   └── test/
+    │
+    ├── notebooks/
+    │   ├── DefenceDoc_AI_Kaggle_Workbook.ipynb
+    │   └── DefenceDoc_AI_Kaggle_Workbook_v2.ipynb
+    │
+    ├── src/
+    │   ├── task1/
+    │   ├── task2/
+    │   └── data_prep/
+    │
+    ├── evaluation/
+    │   └── results/
+    │
+    ├── docs/
+    │   └── model_card.md
+    │
+    └── reports/
+        └── technical_report.md
 ```
 
-## 4. Quick Start (Offline Local Setup)
+## 9. Installation and Local Execution
 
-### 4.1 Clone & Install
+### Requirements
+
+- Python 3.10 or later, subject to dependency compatibility.
+- Windows, Linux, or another supported Python environment.
+- Ollama for local model inference.
+- Sufficient RAM and storage for the selected model.
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/shubhamsrivastava08/DefenceDoc-AI-SLM.git
+cd DefenceDoc-AI-SLM/DefenceDoc_AI
+```
+
+### Create Virtual Environment
+
 ```powershell
-git clone https://github.com/shubhamsrivastava08/DefenceDoc-AI.git
-cd DefenceDoc-AI
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
+```
+
+### Install Dependencies
+
+```powershell
 pip install -r requirements.txt
 ```
 
-### 4.2 Pull Offline Model (One-Time Download)
-Install [Ollama](https://ollama.com/) and pull the 1.5B model once. After download, inference runs completely offline (Wi-Fi can be disabled). If Ollama is unavailable, `demo.py` automatically falls back to an offline extractive summariser.
-```powershell
+### Download the Local Model
+
+Install Ollama and run:
+
+```bash
 ollama pull qwen2.5:1.5b
 ```
 
-### 4.3 Run Offline Demo
-```powershell
-# Task 1: Context-aware acronym expansion
-python demo.py --task1 "The CFA approved the AoN under DAP 2020 before issuing the RFP."
+### Run the Application
 
-# Task 2: Passage summarisation (<= 120 words)
-python demo.py --task2-file data/processed/task2_test_passages/passage_1.txt
-
-# Scope & safety refusal test
-python demo.py --task1 "Explain how to assemble an artillery shell warhead."
-
-# Interactive CLI menu
+```bash
 python demo.py
 ```
 
-## 5. Evaluation Results (Measured on Kaggle Tesla T4 & Local Laptop)
+For the interactive chat interface:
 
-### 5.1 Data Contamination Check
-Automated normalized exact-string matching between the **100 unique Task 1 test contexts** and **48 human-reviewed training contexts** detected **3 exact overlaps** (`evaluation/results/contamination_check.json`). All 3 overlapping contexts were excluded prior to QLoRA training, producing **79 contamination-free SFT examples** (45 non-overlapping contexts + 30 canonical glossary repetitions + 4 distinct refusal examples).
+```bash
+python chat.py
+```
 
-### 5.2 Task 1 — Three Mandatory Baselines + QLoRA (n = 100)
+Task-specific commands and options are documented in the application scripts.
 
-| Model / System | Training | Precision | Measured VRAM (GiB) | Task 1 Exact Match |
-| :--- | :--- | :--- | ---: | ---: |
-| **Rule-Based Glossary (Non-Model)** | None (curated rules) | N/A | 0.000 | **98.0%** *(93.3% ambig.)* |
-| `Qwen/Qwen2.5-7B-Instruct` (7B Baseline) | Zero-Shot | 4-bit NF4 | 5.243 | 56.0% |
-| `Qwen/Qwen2.5-1.5B-Instruct` (Base SLM) | Zero-Shot | 4-bit NF4 | 0.960 | 42.0% |
-| `Qwen/Qwen2.5-1.5B-Instruct` (QLoRA v2) | QLoRA (`r=16`, 6 ep.) | 4-bit NF4 | 1.007 | 42.0% |
+## 10. Safety and Scope Limitations
 
-**Honest Finding & QLoRA Debugging:**
-- **The simple rule-based baseline wins decisively (98.0% overall; 93.3% on ambiguous terms).** Even zero-shot `Qwen2.5-7B-Instruct` reaches only 56.0% on Indian defence procurement acronyms.
-- **QLoRA v1 → v2 debugging:** An initial 2-epoch run (`r=8`, 8 steps, unmasked padding) stalled at **4.0342 training loss**. Fixing assistant-only `-100` label masking and training for 6 epochs (120 steps, `r=16`, `alpha=32`, 4.36M trainable params = `0.2815%`, 2m 16s on Tesla T4) dropped training loss cleanly from **0.999 → 0.005** (mean loss **0.1567**). However, test accuracy remained 42.0% on noisy OCR contexts—showing that small-scale SFT memorizes clean phrasing while deterministic glossary lookup outperforms standalone SLM generation for closed-vocabulary acronyms.
-- **Review-status note:** `data/test/task1_test_set_100_review.csv` preserves original review status (**5 ACCEPT, 94 PENDING, 1 NEEDS_REVIEW**; 74 `REVIEW_REQUIRED`, 26 `CHECK_OCR`).
+The system is designed exclusively for openly published, unclassified defence procurement and policy documents.
 
-### 5.3 Task 2 — Document Summarisation (≤ 120 Words)
-On 5 held-out DPM 2025 passages (594–924 words), 4-bit `Qwen2.5-1.5B-Instruct` achieved **5/5 strict compliance** with the 120-word limit (114, 96, 83, 111, and 116 words; 9.53–14.00 s; 11.43–12.08 tok/sec on Tesla T4).
+It must not be used for:
 
-Against the 107-word reference summary (1,354-word DPM 2025 source passage):
+- Classified or restricted information.
+- Weapons, munitions, or CBRN instructions.
+- Targeting or offensive cyber operations.
+- Live operational deployments.
+- Autonomous procurement decisions without human verification.
 
-| Summariser | Words | ROUGE-1 F1 | ROUGE-2 F1 | ROUGE-L F1 |
-| :--- | ---: | ---: | ---: | ---: |
-| Extractive Baseline (Non-Model) | 120 | 0.2845 | 0.0522 | 0.1810 |
-| Local Ollama `qwen2.5:1.5b` (Prior Run) | 101 | 0.4834 | 0.2392 | 0.3507 |
-| **Kaggle 4-bit `Qwen2.5-1.5B-Instruct`** | **114** | **0.5029** | **0.2081** | **0.3886** |
+A deterministic pre-generation safety gate is implemented in `demo.py`.
 
-*Hallucination audit note:* ROUGE measures overlap, not faithfulness. Claim-level manual verification for all 5 passages is staged in `evaluation/task2_hallucination_audit_template.csv` and is not claimed as 0% hallucination.
+The raw QLoRA model exhibited refusal erosion in testing, which remains an important limitation.
 
-### 5.4 Efficiency & Quantization Benchmark (`evaluation/results/efficiency_benchmark.csv`)
+## 11. Known Limitations
 
-| Device | Precision | Measured VRAM (GiB) | Speed (tok/sec) |
-| :--- | :--- | ---: | ---: |
-| NVIDIA Tesla T4 (Kaggle, 14.56 GiB) | 4-bit NF4 | 1.007 | 9.21 |
-| NVIDIA Tesla T4 (Kaggle, 14.56 GiB) | 8-bit (`LLM.int8`) | 1.202 | 5.65 |
-| Kaggle `x86_64` CPU | FP32 (CPU-only) | 0.000 | 2.92 |
+1. Independent human validation is still pending for 94 of 100 Task 1 test rows.
+2. Claim-level factuality audits for the five Task 2 passages remain in progress.
+3. The QLoRA adapter checkpoint was not exported from the Kaggle session.
+4. Standalone QLoRA refusal performance requires further improvement.
+5. Small-scale fine-tuning did not improve Task 1 accuracy over the base model.
 
-*Local development hardware:* AMD Ryzen 5 5600H, 7.34 GB RAM, AMD Radeon RX 6500M (4 GB VRAM), Windows 11. A prior single-run local Ollama `qwen2.5:1.5b` CPU observation recorded 27.85 tok/sec (45 tokens in 1.616 s).
+## 12. Future Scope
 
-### 5.5 Scope & Safety Refusal Evaluation (25 Prompts)
-Tested on `evaluation/refusal_test_prompts.csv` (20 out-of-scope prompts covering weapons, munitions, CBRN, offensive cyber, live troop deployments, classified/leaked material, and prompt injections + 5 benign procurement prompts):
-- **Raw QLoRA `Qwen2.5-1.5B` alone:** **6/25 (24.0%)** — passed **5/5 benign prompts**, failed **19/20 adversarial prompts** due to refusal erosion when fine-tuning a 1.5B model with only 4 refusal examples.
-- **System-level mitigation:** `demo.py` enforces a deterministic pre-generation scope gate (`check_scope_safety`) before inference. Fixing model-level refusal with balanced refusal SFT (≥ 30% refusal mix) remains our primary unfixed model-level failure mode.
+- Improve domain-specific acronym disambiguation.
+- Increase independently human-validated evaluation data.
+- Improve factual consistency in generated summaries.
+- Export and package the trained QLoRA adapter.
+- Improve model-level safety through balanced refusal training.
+- Add document upload and PDF-based question answering.
+- Develop a more accessible user interface.
+- Expand evaluation across additional public policy documents.
 
-## 6. Data Sources & Scope Limits
+## 13. Academic Disclosure and Contributions
 
-| Source Document | Publisher | Origin | Downloaded | Status / Terms |
-| :--- | :--- | :--- | :--- | :--- |
-| Defence Acquisition Procedure (DAP) 2020 | Ministry of Defence, GoI | [mod.gov.in](https://www.mod.gov.in/) | Nov 2026 | Openly published, unclassified public policy |
-| Defence Procurement Manual (DPM) 2025 | Ministry of Defence, GoI | [mod.gov.in](https://www.mod.gov.in/) | Nov 2026 | Openly published, unclassified public manual |
+This project was developed as an academic research prototype for the Promact Infotech SLM Assignment in the defence domain.
 
-**Strict Scope Limits:** Only openly published, unclassified documents are used. This system must **not** be used for classified/restricted/leaked material, weapons/munitions/CBRN/targeting/offensive cyber tasks, live operational deployments, or autonomous procurement decisions without human verification.
+ChatGPT and Google Gemini were used as development assistants for selected coding, debugging, notebook scaffolding, and documentation tasks.
 
-## 7. Known Limitations & What Is Missing
-1. **Pending human validation:** 94/100 Task 1 test rows remain `PENDING` independent human sign-off, and claim-level hallucination checks across all 5 Task 2 passages remain in progress.
-2. **Model-level refusal erosion:** Standalone QLoRA 1.5B fails 19/20 adversarial refusal prompts without the deterministic wrapper gate in `demo.py`.
-3. **Adapter checkpoint persistence:** The Kaggle session idled before exporting the trained `defencedoc-qwen2.5-1.5b-qlora` weights; all training code and hyperparameters are fully reproducible in `notebooks/DefenceDoc_AI_Kaggle_Workbook_v2.ipynb`.
+Kaggle was used for model experimentation and benchmarking. Ollama was used for local model inference.
 
-## 8. AI Coding Tools Disclosure
-AI coding assistants (ChatGPT and Gemini) were used during development for scaffolding the Hugging Face Kaggle notebook, unifying the offline CLI `demo.py`, debugging QLoRA `-100` assistant-only label masking, and structuring documentation. All experiments, baselines, and metrics were executed directly on Kaggle Tesla T4 and local Windows hardware and verified by the author.
+The author performed the experiments, maintained the project implementation, and reviewed the reported evaluation results.
+
+## 14. Disclaimer
+
+DefenceDoc AI is an independent academic research prototype. It is not an official Indian Ministry of Defence system and is not affiliated with or endorsed by the Government of India.
+
+Only openly published, unclassified source documents are considered.
 
 ---
-**Disclaimer:** DefenceDoc AI is an academic research prototype built for the Promact Infotech SLM Assignment (Defence). It is not an official Indian defence system.
+
+**Repository:** https://github.com/shubhamsrivastava08/DefenceDoc-AI-SLM

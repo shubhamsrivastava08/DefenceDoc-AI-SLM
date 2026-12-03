@@ -85,6 +85,8 @@ def run_task2(passage: str, model: str = "qwen2.5:1.5b", max_words: int = 120) -
             options={"temperature": 0, "num_predict": 180, "num_ctx": 4096},
         )
         summary = resp["message"]["content"].strip()
+        if len(summary.split()) > max_words:
+            summary = extractive_fallback_summary(summary, max_words=max_words)
         return {"status": "ok", "summary": summary, "word_count": len(summary.split()), "backend": f"ollama:{model}"}
     except Exception as exc:
         summary = extractive_fallback_summary(passage, max_words=max_words)

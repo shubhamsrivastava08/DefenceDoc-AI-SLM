@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights and caches
+*.safetensors
+*.gguf
+*.bin
+.cache/
+models/
+outputs/
+experiments/
+
+# OS files
+.DS_Store
+Thumbs.db

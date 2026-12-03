@@ -1,0 +1,6 @@
+{
+  "test_unique_contexts": 100,
+  "train_unique_contexts": 48,
+  "exact_normalized_overlap_count": 3,
+  "action_taken": "All 3 overlapping contexts excluded before QLoRA fine-tuning (79 contamination-free SFT examples)."
+}

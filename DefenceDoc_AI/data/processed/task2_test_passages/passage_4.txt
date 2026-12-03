@@ -1,0 +1,280 @@
+(13)
+ 
+257
+PL 
+Price Level 
+258
+POC 
+Proof Of Concept 
+259
+POV 
+Professional Officer’s Valuation 
+260
+PQB 
+Pre-Qualification Bid 
+261
+PR 
+Provisioning Review 
+262
+PSB 
+Public Sector Bank 
+263
+PSE
+Public Sector Enterprise
+264
+PSO 
+Principal Staff Officer 
+265
+PSU 
+Public Sector Undertaking 
+266
+PV 
+Price Variation 
+267
+QA 
+Quality Assurance 
+268
+QAP 
+Quality Assurance Plan 
+269
+QC 
+Quality Control 
+270
+QCBS 
+Quality and Cost Based Selection 
+271
+QR 
+Qualitative Requirements 
+272
+R&D 
+Research and Development 
+273
+RBI 
+Reserve Bank of India 
+274
+RC 
+Rate Contract (also PA) 
+275
+RFI 
+Request for Information 
+276
+RFP 
+Request for Proposal 
+277
+RHQ 
+Regional Headquarter 
+278
+RIC 
+Rough Indicative Cost 
+279
+ROC 
+Repair Order Contract 
+280
+ROH 
+Repair Overhaul 
+281
+RoP 
+Roll-on Plan 
+282
+RRC
+Rate Repair Contract
+283
+RSVS 
+Resultant Single Vendor Situation 
+284
+RTGS 
+Real Time Gross Settlement 
+285
+SAT 
+Sea Acceptance Trials 
+286
+SBI 
+State Bank of India 
+287
+SCB 
+Scheduled Commercial Bank 
+288
+SCOC 
+Standard Clauses of Contract 
+289
+Secy 
+Secretary 
+290
+SF 
+Financial Score 
+291
+SHG 
+Self Help Groups 
+292
+SI 
+System Integrator 
+293
+SIDM 
+Society of Indian Defence Manufacturers 
+294
+SLA 
+Service Level Agreement 
+295
+SO 
+Supply Order 
+(ix)
+296
+SoC 
+Statement of Case 
+297
+SOP 
+Standard Operating Procedure 
+298
+SoR 
+Schedule of Requirements 
+299
+SoW 
+Scope of Work 
+300
+Specs 
+Specifications 
+301
+SPM 
+Strategic Partnership Model 
+302
+SQR 
+Services Qualitative Requirements 
+303
+SSI 
+Small Scale Industries 
+304
+STE 
+Single Tender Enquiry 
+305
+SW 
+Software 
+306
+SWIFT 
+Society for Worldwide Inter Banking Financial 
+Telecommunication 
+307
+TEC 
+Technical Evaluation Committee 
+308
+TIN 
+Tax Identification Number 
+309
+TLBH 
+Top Level Budget Holder 
+310
+ToR 
+Terms of Reference 
+311
+ToT 
+Transfer of Technology 
+312
+TPC 
+Tender Purchase Committee 
+313
+TT&E 
+Teardown Testing and Evaluation 
+314
+TTL 
+Total Technical Life 
+315
+UCPDC 
+Uniform Customs and Practices for Documentary 
+Credit 
+316
+UK 
+United Kingdom 
+317
+UO 
+Un-official 
+318
+UPS 
+Uninterrupted Power Supply 
+319
+US 
+United States of America 
+320
+USB 
+Universal Serial Bus 
+321
+USD/ US$ 
+US Dollar 
+322
+VA 
+Vulnerability Assessment 
+323
+VCAS 
+Vice Chief of Air Staff 
+324
+VCNS 
+Vice Chief of Naval Staff 
+325
+VCOAS 
+Vice Chief of Army Staff 
+326
+VFM
+Value for Money
+327
+WBG 
+Warranty Bank Guarantee 
+328
+WESEE 
+Weapons and Electronics Systems Engineering 
+Establishment
+ 
+(x)
+CHAPTER 1
+ 
+INTRODUCTION
+ 
+1.1 
+Short Title and Commencement 
+ 
+1.1.1 This Manual shall be called the Defence Procurement Manual, 
+2025 (DPM 2025, for short).
+ 
+1.1.2 This Manual, containing principles and procedures relating to 
+revenue procurement of goods and services for the Defence 
+Services, Organisations and Establishments, laid down in terms 
+of Rule 142 of the General Financial Rules (GFRs) 2017 shall 
+come into force with effect from 1/11/2025. 
+ 
+1.1.3 All ongoing cases of procurement in which Requests for Proposal 
+(RFP) have already been issued, may continue to be regulated by 
+the provisions of the DPM 2009 as amended vide from time to 
+time. 
+ 
+1.2 
+Scope and Applicability 
+ 
+1.2.1 The principles and procedures contained in this Manual are to 
+be followed by all wings of the Ministry of Defence (MoD) and 
+the Defence Services as well as all Organisations including the 
+Indian Coast Guard (ICG) and Jammu & Kashmir Light Infantry 
+(JAKLI), and all Headquarters and subordinate authorities 
+in the Commands/equivalent in other Organisations, lower 
+formations, establishments and units there under at all levels, 
+and shall cover procurement of all goods and services including 
+medical equipment, other than Entitled Rations, Works and 
+Land, classified as Revenue Expenditure and booked under the 
+Revenue Budget Heads, apart from any other type of purchases 
+to which the provisions are made specifically applicable. The 
+Defence Research and Development Organisation (DRDO) and 
+the Defence Public Sector Undertakings (DPSUs) will, however, 
+continue to follow their own procurement procedure. 
+ 
+1.2.2 The procedure laid down in this Manual shall also be applicable 
+to the following: - 
+ 
+(a) 
+Procurement of medical equipment under the Capital Budget 
+Head (apart from medical equipment under the Revenue Budget 
+Heads already covered under Paragraph 1.2.1 above). 
+ 
+(b) 
+Procurements 
+made 
+by 
+the 
+Defence 
+Services/ 
+other

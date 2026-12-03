@@ -1,0 +1,341 @@
+(7)
+ 
+38
+CAG 
+Comptroller and Auditor General 
+39
+CAM 
+Computer-aided manufacturing 
+40
+CAPEX 
+Capital Expenditure 
+41
+CB 
+Contingent Bill 
+42
+CBI 
+Central Bureau of Investigation 
+43
+CCI 
+Competition Commission of India 
+44
+CDA 
+Controller of Defence Accounts 
+45
+CDEC
+Custom Duty exemption certificate
+46
+CE 
+European Economic Area Standards 
+47
+CEC 
+Consultancy Evaluation Committee 
+48
+CEMILAC 
+Centre for Military Airworthiness & Certification
+49
+CERC 
+Cost Estimation & Reasonability Committee 
+50
+CERT-In 
+Indian Computer Emergency Response Team 
+51
+CFA 
+Competent Financial Authority 
+52
+CFR 
+Cost and Freight 
+53
+CFY 
+Current Financial Year 
+54
+CGDA 
+Controller General of Defence Accounts 
+55
+CIF 
+Cost Insurance and Freight 
+56
+CII 
+Confederation of Indian Industry 
+57
+C-in-C 
+Commanding/ Commander-in-Chief 
+58
+CIP 
+Carriage and Insurance Paid To 
+59
+CISC 
+Chief of Integrated Defence Staff to the Chairman 
+Chiefs of Staff Committee 
+60
+CMC 
+Comprehensive Maintenance Contract/ Contract 
+Monitoring Committee 
+61
+CMIE 
+Centre for Monitoring Indian Economy 
+62
+CMMI
+Capability Maturity Model Integration
+63
+CNC 
+Commercial Negotiation Committee /Contract 
+Negotiation Committee 
+64
+COA 
+Contract Operating Authority 
+65
+COM 
+Chief of Materiel 
+66
+COMCASA 
+Communications Compatibility and Security 
+Agreement 
+67
+COMDIS 
+Commander of Coast Guard District 
+68
+COMSEC 
+Communications Security 
+69
+COTS 
+Commercial off-the-shelf 
+70
+CP 
+Central Procurement 
+71
+CPO 
+Central Procurement Organisation 
+72
+CPPP 
+Central Public Procurement Portal 
+73
+CPSE 
+Central Public Sector Enterprises 
+(iii)
+74
+CPT 
+Carriage Paid To 
+75
+CPU 
+Central Processing Unit 
+76
+CRV 
+Certified Receipt Voucher 
+77
+CST 
+Comparative Statement of Tenders 
+78
+CSY 
+Commodore Superintendent Yard 
+79
+CTA 
+Competent Technical Authority 
+80
+CV 
+Curriculum Vitae 
+81
+CVC 
+Central Vigilance Commission 
+82
+DA 
+Defence Attaché 
+83
+DAP 
+Defence Acquisition Procedure/Delivery at Point 
+84
+DAVP 
+Directorate of Advertising and Visual Publicity 
+85
+DBT 
+Direct Bank Transfer 
+86
+DCF 
+Discounted Cash Flow 
+87
+DDO 
+Direct Demanding Officers 
+88
+DDP 
+Department of Defence Production/ Delivered 
+Duty Paid 
+89
+Def Fin 
+Defence Finance 
+90
+DePP 
+Defence e-Procurement Portal 
+91
+Dept 
+Department 
+92
+DFM 
+Directorate of Fleet Maintenance DFPDS 
+93
+DG 
+Director General 
+94
+DGAQA 
+Director General of Aeronautical Quality 
+Assurance 
+95
+DGFT 
+Directorate General of Foreign Trade 
+96
+DGNAI 
+Director General of Naval Armament Inspection 
+97
+DGQA 
+Director General Quality Assurance 
+98
+DHQ 
+District Headquarter 
+99
+DIN 
+Deutsches Institut für Normung (Germany) 
+100
+DL 
+Defect List 
+101
+DMA 
+Department of Military Affairs 
+102
+DP 
+Delivery Period 
+103
+DPIIT 
+Department for Promotion of Industry and 
+Internal Trade 
+104
+DPM 
+Defence Procurement Manual 
+105
+DPMF 
+Defence Procurement Manual Form 
+106
+DPR 
+Detailed Project Report 
+107
+DPSU 
+Defence Public Sector Undertaking 
+108
+DPU 
+Delivered at Place Unloaded 
+109
+DRDO 
+Defence Research and Development Organisation 
+110
+DS 
+Defence Services 
+(iv)
+111
+DSC 
+Digital Signature Certificate 
+112
+EAS 
+Expenditure Angle Sanction 
+113
+e-BG 
+Electronic Bank Guarantee 
+114
+ECS 
+Electronic Clearing Services 
+115
+EMD 
+Electronic Earnest Money Deposit (also Bid 
+Security) 
+116
+EoI 
+Expression of Interest 
+117
+EPF 
+Employees Provident Fund 
+118
+ERP 
+Enterprise Resource Planning 
+119
+ERV 
+Exchange Rate Variation 
+120
+ESI 
+Employees State Insurance 
+121
+ESIC 
+Employees’ State Insurance Corporation 
+122
+EXW 
+Ex Works 
+123
+FA 
+Financial Advisor 
+124
+FAS 
+Free Alongside Ship 
+125
+FAT 
+Factory Acceptance Trials 
+126
+FCA 
+Free Carrier 
+127
+FDA 
+Food and Drug Administration (US) 
+128
+FDI
+Foreign Direct Investment
+129
+FDR 
+Fixed Deposit Receipt 
+130
+FE 
+Foreign Exchange 
+131
+FEMA 
+Foreign Exchange Management Act 
+132
+FICCI 
+Federation of Indian Chambers of Commerce & 
+Industry 
+133
+FMS 
+Foreign Military Sales 
+134
+FOB 
+Free On Board 
+135
+FOL 
+Fuels, Oils and Lubricants 
+136
+FOS
+Follow-on-support
+137
+FP 
+Financial Proposal 
+138
+FSMTC 
+Federal Service of Military-Technical 
+139
+FY 
+Financial year 
+140
+GCS 
+Green Channel Status 
+141
+GeM 
+Government e-Marketplace 
+142
+GeMAR & PTS GeM Availability Report and Past Transaction 
+Summary 
+143
+GFR 
+General Financial Rules 
+144
+GoI 
+Government of India 
+145
+GOST 
+Gosudarstvennyy Standart (Russia) 
+146
+Govt 
+Government 
+(v)

@@ -1,0 +1,6 @@
+Model: qwen2.5:1.5b
+Source words: 1354
+Summary words: 101
+Word limit: 120
+Generation time: 7.00 seconds
+Generated tokens: 135

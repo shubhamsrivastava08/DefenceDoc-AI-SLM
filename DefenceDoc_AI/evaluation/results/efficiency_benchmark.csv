@@ -1,0 +1,4 @@
+Device,Precision,Measured_VRAM_GiB,Mean_Tok_Per_Sec
+Tesla T4,4-bit,1.007,9.21
+Tesla T4,8-bit,1.202,5.65
+CPU (x86_64),FP32 (CPU),0.0,2.92

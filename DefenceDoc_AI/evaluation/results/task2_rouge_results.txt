@@ -1,0 +1,16 @@
+TASK 2: EXTRACTIVE BASELINE EVALUATION
+Source: Defence Procurement Manual 2025
+Source word count: 1354
+Reference summary words: 107
+Generated summary words: 120
+
+ROUGE SCORES (F1):
+rouge1: 0.2845
+rouge2: 0.0522
+rougeL: 0.1810
+
+Generated summary saved at:
+D:\DefenceDoc_AI-20261130T164923Z-1-001\DefenceDoc_AI\data\processed\task2_extractive_summary.txt
+
+This is a frequency-based extractive baseline.
+ROUGE measures textual overlap, not factual correctness.

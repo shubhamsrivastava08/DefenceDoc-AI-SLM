@@ -1,0 +1,5 @@
+Model,Training,Quantization,GPU_VRAM_GiB,Task1_Exact_Acc
+Rule-Based Glossary (Non-Model),None,N/A,0.000,0.980
+Qwen2.5-7B-Instruct (Base),Zero-Shot,4-bit NF4,5.243,0.560
+Qwen2.5-1.5B-Instruct (Base),Zero-Shot,4-bit NF4,0.960,0.420
+Qwen2.5-1.5B-Instruct (QLoRA v2),"QLoRA (r=16, 6 ep)",4-bit NF4,1.007,0.420

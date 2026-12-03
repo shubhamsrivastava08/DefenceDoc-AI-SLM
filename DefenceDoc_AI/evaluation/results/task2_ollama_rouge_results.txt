@@ -1,0 +1,6 @@
+QWEN MODEL ROUGE EVALUATION
+Reference words: 107
+Generated words: 101
+rouge1: Precision=0.5000, Recall=0.4679, F1=0.4834
+rouge2: Precision=0.2475, Recall=0.2315, F1=0.2392
+rougeL: Precision=0.3627, Recall=0.3394, F1=0.3507

@@ -1,0 +1,42 @@
+[
+    {
+        "passage": 1,
+        "source_words": 652,
+        "summary_words": 71,
+        "generation_seconds": 7.66,
+        "within_120_words": true,
+        "summary_file": "summary_1.txt"
+    },
+    {
+        "passage": 2,
+        "source_words": 620,
+        "summary_words": 20,
+        "generation_seconds": 4.62,
+        "within_120_words": true,
+        "summary_file": "summary_2.txt"
+    },
+    {
+        "passage": 3,
+        "source_words": 594,
+        "summary_words": 115,
+        "generation_seconds": 7.54,
+        "within_120_words": true,
+        "summary_file": "summary_3.txt"
+    },
+    {
+        "passage": 4,
+        "source_words": 659,
+        "summary_words": 79,
+        "generation_seconds": 5.58,
+        "within_120_words": true,
+        "summary_file": "summary_4.txt"
+    },
+    {
+        "passage": 5,
+        "source_words": 924,
+        "summary_words": 120,
+        "generation_seconds": 31.12,
+        "within_120_words": true,
+        "summary_file": "summary_5.txt"
+    }
+]

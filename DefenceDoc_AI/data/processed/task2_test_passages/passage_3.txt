@@ -1,0 +1,340 @@
+147
+GoW 
+Growth of Work 
+148
+GPF
+General Provident Fund
+149
+GSQR 
+General Staff Qualitative Requirement 
+150
+GST 
+Goods and Services Tax 
+151
+GSTIN 
+GST Identification Number 
+152
+GTE 
+Global Tender Enquiry 
+153
+HAT 
+Harbour Acceptance Trials 
+154
+HQ 
+Headquarter 
+155
+HSN 
+Harmonized System of Nomenclature 
+156
+HW 
+Hardware 
+157
+IAF 
+Indian Air Force 
+158
+IC
+Indian Content
+159
+ICA 
+Indian Council of Arbitration 
+160
+ICADR 
+International Centre For Alternative Dispute 
+Resolution 
+161
+ICC 
+International Chamber of Commerce 
+162
+ICG 
+Indian Coast Guard 
+163
+ICT 
+Information and Communication Technology 
+164
+IEEE IFA
+Institute of Electrical and Electronics Engineers 
+Integrated Financial Advisor
+165
+IGA 
+Inter Government Agreement 
+166
+IIT 
+Indian Institute of Technology 
+167
+IMF 
+International Monetary Fund 
+168
+IN 
+Indian Navy 
+169
+Inco-terms 
+International Commercial Terms 
+170
+Infosec 
+Information Security 
+171
+INR 
+Indian Rupee 
+172
+IP 
+Internet Protocol/Integrity Pact
+173
+IPBG 
+Integrity Pact Bank Guarantee 
+174
+IPR 
+Intellectual Propriety Rights 
+175
+IS 
+International Standards 
+176
+ISO 
+Inter-Services Organization /International 
+Organization for Standardization 
+177
+IT 
+Information Technology 
+178
+ITU 
+International Telecommunication Union 
+179
+JAKLI 
+Jammu & Kashmir Light Infantry 
+180
+JIT 
+Just –in-Time 
+181
+JLG 
+Joint Liability Group 
+182
+JRI 
+Joint Receipt Inspection 
+(vi)
+183
+JS 
+Joint Secretary 
+184
+JS & Addl FA 
+Joint Secretary & Additional Financial Advisor 
+185
+JSG 
+Joint Service Guide 
+186
+JSQR 
+Joint Staff Qualitative Requirements 
+187
+JV 
+Joint Venture 
+188
+KVIC 
+Khadi & Village Industries Commission 
+189
+L1 
+Lowest Bid in Tender Evaluation Process 
+190
+Lab 
+Laboratory 
+191
+LAO 
+Local Audit Office 
+192
+LC 
+Letter of Credit 
+193
+LCS 
+Least Cost System 
+194
+LD 
+Liquidated Damages 
+195
+LEMOA 
+Logistics Exchange Memorandum of Agreement 
+196
+LME 
+London Metal Exchange 
+197
+LOA 
+Letter of Offer & Acceptance 
+198
+LOI 
+Letter of Intent 
+199
+LOR 
+Letter of Request 
+200
+LP 
+Local Purchase 
+201
+LPC 
+Local Purchase Committee 
+202
+LPP 
+ Last Purchase Price 
+203
+LTBA 
+Long Terms Business Agreement 
+204
+LTE 
+Limited Tender Enquiry 
+205
+Meity 
+Ministry of Electronics and Information 
+Technology 
+206
+MET 
+Maintainability Evaluation Trials 
+207
+MHR 
+Man-Hour Rate 
+208
+MM19 
+Aerospace and electronic Cost Indices (UK) 
+209
+MMR 
+Minerals & Metals Review 
+210
+MoD 
+Ministry of Defence 
+211
+MoF 
+Ministry of Finance 
+212
+MOQ 
+Minimum Order Quality 
+213
+MoU 
+Memorandum of Undertaking 
+214
+MRLS 
+Manufactures Recommended List of Spares 
+215
+MRO 
+Maintenance Repair Overhaul 
+216
+MS 
+Market Survey 
+217
+MSE 
+Micro and Small Enterprises 
+218
+MSL 
+Minimum Stock Level 
+219
+MSME 
+Micro, Small & Medium Enterprises 
+220
+MT 
+Mechanical Transport 
+(vii)
+221
+MYRR 
+Mid-Year Refit Review 
+222
+NABL 
+National Accreditation Board for Testing and 
+Calibration Laboratories 
+223
+NAVSUP WSS 
+Naval Support Weapons Systems Support 
+224
+NAY 
+Naval Aircraft Yard 
+225
+NCNC 
+No-Cost- No-Commitment 
+226
+NEFT 
+National Electronic Funds Transfer 
+227
+NIC 
+National Informatics Centre 
+228
+NICSI 
+National Informatics Centre Services 
+Incorporated 
+229
+NIT 
+Notice Inviting Tender 
+230
+NIV 
+Not in Vocabulary 
+231
+NMS 
+New Management Strategy 
+232
+NOC 
+No Objection Certificate 
+233
+NPV 
+Net Present Value 
+234
+NRE 
+Non- Recurring Engineering 
+235
+NSIC 
+National Small Industries Corporation 
+236
+OBS 
+Onboard Spares 
+237
+OEM 
+Original Equipment Manufacturer 
+238
+OES 
+Original Equipment Supplier 
+239
+OH 
+Overhaul 
+240
+OHC 
+Overhauled Conditioned 
+241
+OPEX 
+Operational Expenditure 
+242
+OPM 
+Original Part Manufacturer 
+243
+OSS 
+Operations Support System 
+244
+OTE 
+Open Tender Enquiry 
+245
+PA 
+Price Agreement (also RC) 
+246
+PAC 
+Proprietary Article Certificate 
+247
+PAN 
+Permanent Account Number 
+248
+PBG 
+Performance Bank Guarantee (also Performance 
+Security) 
+249
+PBL
+Performance Based Logistics
+250
+PC
+Procurement Committee
+251
+PCDA 
+Principal Controller of Defence Accounts 
+252
+PCIP
+Pre-Contract Integrity Pact
+253
+PCM 
+Post Contract Management 
+254
+PDD 
+Post Defectation Demand 
+255
+PDI 
+Pre-Dispatch Inspection 
+256
+PIFA 
+Principal IFA 
+(viii)

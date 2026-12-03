@@ -1,0 +1,173 @@
+1.3.6 Competent Financial Authority (CFA).
+(a)
+An authority duly empowered by the Government of India
+to sanction and approve expenditure from the organisation
+concerned’s budget up to a specified limit in terms of amount of
+such expenditure and subject to availability of funds. All financial
+powers are to be exercised by the appropriate CFA.
+(b)
+Next Higher CFA.
+(i)
+Where financial powers are delegated to several authorities under
+one hierarchical chain within the same sub-schedule/ serial/
+head of the respective Delegation of Financial Powers, authority
+with higher delegated financial powers shall constitute the ‘Next
+Higher CFA’.
+(ii)
+The ‘Next Higher CFA’ for the Top Level Budget Holder (TLBH)
+of an organisation shall be the lowest CFA in the corresponding
+sub-schedule/ serial/ head of Delegation of Financial Powers in
+MoD (DFPM).
+(iii)
+If the highest CFA in a particular sub-schedule/ serial/ head is
+below the TLBH of an organisation and approval of ‘Next Higher
+CFA’ is required, then the TLBH shall be the ‘Next Higher CFA’.
+(c)
+Top Level Budget Holder (TLBH). The authority within an
+organisation to whom the budget of that organisation is allocated
+by the Government of India. The TLBH of an organisation has
+the freedom to manage the budget so allocated to achieve the
+objectives of the organisation in the most economic, efficient
+and effective manner, while remaining within the limits of the
+delegated authority.
+1.3.7 Contract. A proposal or offer when accepted is a promise. A
+promise and every set of promises forming the consideration
+for each other is an agreement. An agreement, if made with
+free consent of parties competent to contract, for a lawful
+consideration and with a lawful object, is a contract.
+1.3.8 Direct Demanding Officers (DDOs). The authorities in the
+Services/ Departments/ establishments/ units/ hospitals/ etc.,
+
+[PDF page 18]
+who have been duly authorised to place purchase orders directly
+on the rate contract holding firms/ suppliers with whom Rate
+Contracts have been concluded for the particular items/ goods.
+1.3.9 Electronic Reverse Auction. An online real-time purchasing
+technique utilised by the Procuring Entity to select the successful
+bid, which involves presentation by bidders of successively more
+favourable bids during a scheduled period of time and automatic
+evaluation of bids.
+1.3.10 e-Procurement. The use of information and communication
+technology (especially the internet) by the Procuring Entity in
+conducting its procurement processes with bidders for the
+acquisition of goods (supplies) and services with the aim of
+open, non discriminatory and efficient procurement through
+transparent procedures.
+1.3.11 Financial Powers. The powers to approve expenditure to be
+incurred for bonafide purposes in accordance with the laid
+down procedure and subject to availability of funds. The powers
+delegated by MoD to various authorities in the Service HQs and
+other organisations/establishments under them, as also to
+authorities in other organisations under the MoD, are vested in
+particular posts and shall not be further sub-delegated to any
+subordinate authority by the delegatee occupying such posts.
+However, on the strict understanding that the sole responsibility
+rests on them, the authorities to whom financial powers have
+been delegated, may authorise staff officer(s)/ subordinate
+officers to sign communications and financial documents on
+their behalf, provided they have given the requisite approvals/
+orders on file and the name of the officer who is authorised to
+sign is communicated to the Audit Officer concerned.
+1.3.12 General Staff Qualitative Requirements (GSQRs)/Naval SQRs
+(NSQRs)/Air Force SQRs (AFSQRs)/ Joint SQRs (JSQRs).  The
+GSQRs/ NSQRs/ AFSQRs lay down the technical parameters
+of the equipment/ items required by the Army/ Navy/ Air
+Force reflecting the user’s requirements in terms of functional
+characteristics of the stores being procured. These also indicate
+the requirement of military grade, ruggedized or commercial off-
+the-shelf (COTS) items. JSQRs refer to specifications in cases
+where commonality of equipment exists and standardisation
+of Qualitative Requirements (QRs) between the three Services
+is merited. As a general rule, SQRs should be developed as per
+indigenous technologies/ capabilities.
+1.3.13 Goods. The term ‘Goods’ used in this Manual includes all
+articles, material, commodity, livestock, furniture, fixtures,
+
+[PDF page 19]
+raw material, spares, aggregates, instruments, machinery,
+equipment, industrial plant, vehicles, aircraft, ships, medicines,
+railway rolling stock, assemblies, sub-assemblies, accessories,
+a group of machineries comprising an integrated production
+process, IT hardware, consumables or such other category of
+goods or intangible products like software, technology transfer,
+licences, patents or other intellectual properties purchased or
+otherwise acquired for the use of Government (but excludes
+books, publications, periodicals, etc., for a library). The term
+‘goods’ may also include certain small works and/ or services
+which are incidental or consequential to the supply of such
+goods, such as packaging, transportation, insurance, installation,
+commissioning, training, maintenance, repairs, and upgrades.
+The term ‘Stores’ has also been used at some places in this
+Manual to refer to ‘Goods’ and/or ‘Services’.
+1.3.14 Indent. A requisition placed by the provisioning authority on the
+Procurement Entity to procure an item. Indent is the authority for
+initiating procurement action and may contain one or more items,
+each with a distinct item code/ part number. All necessary details
+of the item, including quantity, denomination, estimated price,
+specification, drawing, scope of supply, budget code head, date
+by which required and inspection authority are to be indicated in
+the indent to enable prompt procurement of the item.
+1.3.15 Indenting Agency/ Indenter. A logistics entity that places the
+requirement of stores in the form of an indent on a Procurement
+Entity to meet the requirement of stores based on periodic reviews
+or urgent unforeseen requirements. Normally, the indenting
+agency is a store holding agency and the indenter is a person
+authorised to raise indents on behalf of the indenting agency.
+1.3.16 Indian Vendor/ Bidder.
+(a) Unless specifically provided for in a clause/ section/
+chapter or elsewhere in this Manual, an Indian Vendor/
+Bidder by whatever nomenclature when referred to, means
+– for Defence products requiring industrial licence, an Indian
+entity, which could include incorporation/ ownership models
+as per Companies Act, Partnership Firm, Proprietorship and
+other types of ownership models, including Societies as per
+relevant laws, complying with, besides other regulations
+in force, the guidelines/ licensing requirements stipulated
+by the Department for Promotion of Industry and Internal
+Trade (DPIIT) as applicable. For Defence products not
+requiring industrial licence, an Indian entity registered under
+the relevant Indian laws and complying with all regulations
+
+[PDF page 20]
+in force applicable to that industry will be classified as an
+Indian Vendor/ Bidder.
+Note :
+“Definition of Indian Company/Entity/Vendor be
+adopted as per the provisions of Companies Act 2013 or
+any other Act/Rules/Regulations notified by Government of
+India, as amended from time to time”.
+(b) The following additional conditions relating to ownership and
+control, will apply to Indigenous Design and Development
+categories covered in Chapter 10:-
+(i)
+Ownership by Resident Indian Citizen(s). A company
+is considered as ‘Owned’ by resident Indian citizens
+if more than fifty percent (50%) of the capital in it is
+directly or beneficially owned by resident Indian citizens
+and/ or Indian companies, which are ultimately owned
+and controlled by resident Indian citizens. This implies
+that the maximum permitted Foreign Direct Investment
+(FDI) shall be forty-nine percent (49%). No pyramiding
+of FDI in Indian holding companies or in Indian entities
+subscribing to shares or securities of the Applicant
+Company shall be permitted. Indirect foreign investment
+shall be accounted for in counting the forty-nine percent
+(49%) FDI.
+(ii) Control by Resident Indian Citizen(s) (As defined in
+the Companies Act   2013). ‘Control’ shall include the
+right to appoint majority of the directors or to control
+the management or policy decisions exercisable by
+person/s directly or indirectly including by virtue of their
+shareholding or management rights or shareholder’s
+agreements or voting agreements.
+1.3.17 Inspecting Agency. The Inspecting Authority nominates the
+Inspecting Agency and the Inspecting Officer, based on the
+type of items and geographical location of the purchaser and
+supplier. The Inspecting officer need not necessarily be from the
+organisation of the Inspecting Authority.
+1.3.18 Inspecting Authority. Authority, which promulgates inspection
+methodology and nominates suitable Inspection or Inspecting
+Agency for specific contracts. Normally, AHSP is designated as
+the Inspecting Authority. This may be DGQA/DGAQA/DGNAI or
+Government authorised QA organisation as nominated by CFA for
+Defence related items.
